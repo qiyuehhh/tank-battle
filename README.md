@@ -2,6 +2,8 @@
 
 一个经典《坦克大战》（Battle City）风格的 HTML5 网页游戏。**全部代码都在这一个 `index.html` 里**——零依赖、零构建、无需联网，双击用浏览器打开就能玩，同时支持桌面键盘与手机触屏。
 
+**在线试玩：<https://qiyuehhh.github.io/tank-battle/>**
+
 ![坦克大战 游戏画面](screenshots/gameplay.png)
 
 ## 亮点
@@ -22,6 +24,12 @@
 
 ## 开始游戏
 
+### 在线游玩
+
+直接打开 **<https://qiyuehhh.github.io/tank-battle/>** 即可开玩（由 GitHub Pages 托管）。
+
+### 本地游玩
+
 1. 下载或克隆本仓库；
 2. 用浏览器打开 `index.html` 即可（推荐 Chrome / Edge / Firefox / Safari 等现代浏览器）。
 
@@ -34,8 +42,6 @@ npx serve .
 ```
 
 然后访问 `http://localhost:8000`。
-
-> 如果仓库开启了 GitHub Pages，也可以直接在线游玩：`https://<你的用户名>.github.io/tank-battle/`。
 
 ## 操作方式
 
